@@ -1,1 +1,1 @@
-MQ2Overseer : Provides a user friendly interface to control the in game Overseer quest window. You can track active quests, explore the new quests, or have the plugin run it 100% automatically for you.
+![image](https://user-images.githubusercontent.com/45767419/84360907-db3fed80-ab98-11ea-95a9-2933b4494841.png)
